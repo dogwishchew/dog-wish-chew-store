@@ -5,7 +5,7 @@ compatibility_date = "2026-12-27"
 [[d1_databases]]
 binding = "DB"
 database_name = "dog-wish-chew-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "ce46c6db-8d5e-459b-adf5-fc1e52e9a3eb"
 
 # Optional: create an R2 bucket and uncomment after configuring it.
 # [[r2_buckets]]
